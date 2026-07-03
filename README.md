@@ -1,5 +1,7 @@
 # Codex Limits
 
+![Codex Limits](assets/CodexLimits.png)
+
 Install a Codex skill that checks Codex reset credits, rate-limit windows, local usage metadata, and read-only online usage/profile data.
 
 ```sh

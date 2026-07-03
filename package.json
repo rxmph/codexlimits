@@ -7,6 +7,7 @@
     "codexlimits": "internal/cli/codexlimits.mjs"
   },
   "files": [
+    "assets/",
     "internal/",
     "LICENSE",
     "README.md"
