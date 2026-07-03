@@ -1,0 +1,38 @@
+{
+  "name": "codexlimits",
+  "version": "0.1.0",
+  "description": "Install a Codex skill for checking Codex usage, reset credits, and rate-limit windows.",
+  "type": "module",
+  "bin": {
+    "codexlimits": "internal/cli/codexlimits.mjs"
+  },
+  "files": [
+    "internal/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "doctor": "node internal/cli/codexlimits.mjs doctor",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "codex",
+    "codex-skill",
+    "usage",
+    "rate-limit",
+    "reset-credits"
+  ],
+  "author": "rxmph",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rxmph/codexlimits.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rxmph/codexlimits/issues"
+  },
+  "homepage": "https://github.com/rxmph/codexlimits#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
