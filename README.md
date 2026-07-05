@@ -4,6 +4,18 @@
 
 Install a Codex skill that checks Codex reset credits, rate-limit windows, local usage metadata, and read-only online usage/profile data.
 
+## Important Auth Notice
+
+Codex Limits is not fully local by default. For reset credits, rate-limit windows, and online usage/profile checks, it reads your existing Codex login at `~/.codex/auth.json` and uses the access token and account ID from that file to make read-only `GET` requests to ChatGPT/Codex backend endpoints.
+
+It does not ask for an OpenAI API key, does not store a copy of your token, and does not write to `auth.json`.
+
+If you only want local metadata and no network calls, run:
+
+```sh
+npx codexlimits run local-usage
+```
+
 ```sh
 npx codexlimits
 ```
@@ -54,7 +66,7 @@ No OpenAI API key or third-party Python package is required.
 
 ## Privacy
 
-Codex Limits reuses the existing Codex login file at `~/.codex/auth.json`. It does not ask for or store an OpenAI API key.
+Codex Limits reads the existing Codex login file at `~/.codex/auth.json` for online checks. Specifically, it reads `tokens.access_token` and `tokens.account_id` so it can authenticate read-only requests. It does not ask for an OpenAI API key, store a copy of those values, or print them.
 
 Online checks use read-only `GET` requests to undocumented ChatGPT/Codex backend endpoints. Sensitive fields such as tokens, account IDs, emails, cookies, secrets, and session values are redacted before display or export.
 
